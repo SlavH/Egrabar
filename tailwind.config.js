@@ -6,9 +6,9 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["CalibriCustom", "var(--font-inter)", "sans-serif"],
-        serif: ["CalibriCustom", "serif"],
-        calibri: ["CalibriCustom", "sans-serif"],
+        sans: ["CalibriCustom", "Calibri", "Helvetica", "Arial", "sans-serif"],
+        serif: ["CalibriCustom", "Georgia", "serif"],
+        calibri: ["CalibriCustom", "Calibri", "Arial", "sans-serif"],
       },
     },
   },
