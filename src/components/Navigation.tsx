@@ -43,12 +43,12 @@ export default function Navigation() {
             </span>
           </Link>
 
-          <div className="hidden lg:flex items-center gap-2 xl:gap-6">
+          <div className="hidden 2xl:flex items-center gap-6">
             {navLinks.map((link) => (
                 <Link
                   key={link.key}
                   href={link.href}
-                  className="text-[9px] lg:text-xs xl:text-sm font-medium text-slate-200 hover:text-blue-300 transition-colors whitespace-nowrap"
+                  className="text-xs 2xl:text-sm font-medium text-slate-200 hover:text-blue-300 transition-colors whitespace-nowrap"
                 >
                   {t.nav[link.key as keyof typeof t.nav]}
                   <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 transition-all group-hover:w-full" />
