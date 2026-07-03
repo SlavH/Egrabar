@@ -48,8 +48,8 @@ export default function Navigation() {
               <Link
                 key={link.key}
                 href={link.href}
-                className="text-[10px] lg:text-[10px] xl:text-[12px] 2xl:text-sm font-medium text-slate-200 hover:text-blue-300 transition-colors whitespace-nowrap"
-              >
+                  className="text-[10px] lg:text-[10px] xl:text-[12px] 2xl:text-sm font-medium text-slate-200 hover:text-blue-300 transition-colors whitespace-nowrap relative group"
+                >
                   {t.nav[link.key as keyof typeof t.nav]}
                   <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 transition-all group-hover:w-full" />
                 </Link>
