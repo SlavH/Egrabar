@@ -30,11 +30,11 @@ export default function Navigation() {
   }, []);
 
   return (
-      <nav
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          isScrolled ? 'glass py-3' : 'bg-transparent py-5'
-        }`}
-      >
+    <nav
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+        isScrolled ? 'glass py-3' : 'bg-transparent py-5'
+      }`}
+    >
         <div className="max-w-[90rem] mx-auto px-6 flex items-center justify-between relative">
           <Link href="/" className="flex items-center gap-1.5 group relative z-[120]">
             <img src="/nur.png" alt="Logo" className="w-10 h-10 rounded-lg" />
@@ -45,14 +45,14 @@ export default function Navigation() {
 
           <div className="hidden lg:flex items-center gap-2 xl:gap-6">
             {navLinks.map((link) => (
-              <a
-                key={link.name}
-                href={link.href}
-                className="text-xs xl:text-sm font-medium text-slate-200 hover:text-blue-300 transition-colors whitespace-nowrap"
-              >
-                {t.nav[link.key as keyof typeof t.nav]}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 transition-all group-hover:w-full" />
-              </Link>
+                <Link
+                  key={link.key}
+                  href={link.href}
+                  className="text-xs xl:text-sm font-medium text-slate-200 hover:text-blue-300 transition-colors whitespace-nowrap"
+                >
+                  {t.nav[link.key as keyof typeof t.nav]}
+                  <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 transition-all group-hover:w-full" />
+                </Link>
             ))}
           </div>
 
